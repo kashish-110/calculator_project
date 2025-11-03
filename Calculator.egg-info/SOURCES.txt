@@ -1,0 +1,13 @@
+MANIFEST.in
+README.md
+setup.py
+Calculator.egg-info/PKG-INFO
+Calculator.egg-info/SOURCES.txt
+Calculator.egg-info/dependency_links.txt
+Calculator.egg-info/top_level.txt
+calculator_project_package/CalculatorProjectPackage.py
+calculator_project_package/CommonEnums.py
+calculator_project_package/Helper.py
+calculator_project_package/__init__.py
+calculator_project_package/configuration.py
+calculator_project_package/data/config.ini
